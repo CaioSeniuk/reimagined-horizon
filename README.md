@@ -2,6 +2,10 @@
 
 [Português](README.pt-BR.md)
 
+> [!IMPORTANT]
+> **FOR HORIZON ONLY.** The resource pack this script creates is made for [Horizon](https://playhorizon.dev), the Rust reimplementation of Minecraft: Java
+> Edition. It is **not** meant for the original Minecraft, Fabric, Forge, NeoForge or Bedrock, and was not tested there.
+
 Converts the [Reimagined](https://modrinth.com/resourcepack/reimagined) resource pack v1.63.7 for [Horizon](https://playhorizon.dev), the Rust reimplementation of
 Minecraft: Java Edition. It repeats the changes [Horizon Translator](https://github.com/merenotnoonereal/Horizon-Translator) 1.0.10 made to this pack.
 

@@ -2,6 +2,10 @@
 
 [English](README.md)
 
+> [!IMPORTANT]
+> **SOMENTE PARA O HORIZON.** O pacote de textura que este script gera é para o [Horizon](https://playhorizon.dev), a reimplementação do Minecraft: Java Edition em
+> Rust. **Não** é para o Minecraft original, Fabric, Forge, NeoForge ou Bedrock, e não foi testado neles.
+
 Converte o pacote de textura [Reimagined](https://modrinth.com/resourcepack/reimagined) v1.63.7 para o [Horizon](https://playhorizon.dev), a reimplementação do
 Minecraft: Java Edition em Rust. Ele repete as mudanças que o [Horizon Translator](https://github.com/merenotnoonereal/Horizon-Translator) 1.0.10 fez neste pacote.
 
