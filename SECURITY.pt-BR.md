@@ -7,7 +7,7 @@ Você não precisa confiar em nós. Confira o script antes de executá-lo:
 1. **Baixe, leia e só então execute**, em vez de mandar direto para o Python:
 
    ```bash
-   curl -fsSLO https://raw.githubusercontent.com/CaioSeniuk/reimagined-horizon/main/convert.py
+   curl -fsSLO https://raw.githubusercontent.com/CaioSeniuk/reimagined-horizon/v1.0.0/convert.py
    less convert.py
    python3 convert.py
    ```

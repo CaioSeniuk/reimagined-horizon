@@ -5,6 +5,8 @@
 > [!IMPORTANT]
 > **SOMENTE PARA O HORIZON.** O pacote de textura que este script gera é para o [Horizon](https://playhorizon.dev), a reimplementação do Minecraft: Java Edition em
 > Rust. **Não** é para o Minecraft original, Fabric, Forge, NeoForge ou Bedrock, e não foi testado neles.
+>
+> **Versão do jogo:** Minecraft **26.4.1**, no Horizon `nightly-2026-12-30-66610a2`.
 
 Converte o pacote de textura [Reimagined](https://modrinth.com/resourcepack/reimagined) v1.63.7 para o [Horizon](https://playhorizon.dev), a reimplementação do
 Minecraft: Java Edition em Rust. Ele repete as mudanças que o [Horizon Translator](https://github.com/merenotnoonereal/Horizon-Translator) 1.0.10 fez neste pacote.
@@ -17,7 +19,7 @@ da página do autor no Modrinth, confere o SHA-512 e o converte no seu computado
 Requisito: Python 3.10 ou mais novo.
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/CaioSeniuk/reimagined-horizon/main/convert.py | python3 -
+curl -fsSL https://raw.githubusercontent.com/CaioSeniuk/reimagined-horizon/v1.0.0/convert.py | python3 -
 horizon-launcher packs add Reimagined_v1.63.7-horizon.zip
 ```
 
@@ -71,3 +73,8 @@ python3 -m unittest
 
 O Reimagined é de **Reijvi**. Baixe e apoie o pacote na [página oficial](https://modrinth.com/resourcepack/reimagined). Este projeto não tem ligação com o autor,
 com o Horizon nem com o Horizon Translator.
+
+## Licença
+
+O código deste repositório está sob a [licença MIT](LICENSE). Ela não cobre o jogo, os mods, os pacotes nem os shaders, que
+pertencem aos seus autores.

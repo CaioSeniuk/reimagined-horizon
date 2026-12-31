@@ -5,6 +5,8 @@
 > [!IMPORTANT]
 > **FOR HORIZON ONLY.** The resource pack this script creates is made for [Horizon](https://playhorizon.dev), the Rust reimplementation of Minecraft: Java
 > Edition. It is **not** meant for the original Minecraft, Fabric, Forge, NeoForge or Bedrock, and was not tested there.
+>
+> **Game version:** Minecraft **26.4.1**, on Horizon `nightly-2026-12-30-66610a2`.
 
 Converts the [Reimagined](https://modrinth.com/resourcepack/reimagined) resource pack v1.63.7 for [Horizon](https://playhorizon.dev), the Rust reimplementation of
 Minecraft: Java Edition. It repeats the changes [Horizon Translator](https://github.com/merenotnoonereal/Horizon-Translator) 1.0.10 made to this pack.
@@ -17,7 +19,7 @@ the author's Modrinth page, checks its SHA-512 and converts it on your computer.
 Requirement: Python 3.10 or newer.
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/CaioSeniuk/reimagined-horizon/main/convert.py | python3 -
+curl -fsSL https://raw.githubusercontent.com/CaioSeniuk/reimagined-horizon/v1.0.0/convert.py | python3 -
 horizon-launcher packs add Reimagined_v1.63.7-horizon.zip
 ```
 
@@ -71,3 +73,8 @@ python3 -m unittest
 
 Reimagined is by **Reijvi**. Download and support it on the [official page](https://modrinth.com/resourcepack/reimagined). This project is not affiliated with the
 author, Horizon or Horizon Translator.
+
+## License
+
+Code in this repository is under the [MIT license](LICENSE). It does not cover the game, mods, packs or shaders, which
+belong to their authors.
